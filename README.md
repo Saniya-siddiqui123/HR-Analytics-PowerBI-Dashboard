@@ -34,7 +34,7 @@ To analyze employee attrition patterns and provide meaningful insights that can 
 
 Interactive HR Analytics Dashboard built in Power BI.
 
-![HR Analytics Dashboard](dashboard_preview.png)
+![HR Analytics Dashboard](HR%20Analytics%20Dashboard.png)
 
 ## 👩‍💻 Author
 Saniya Siddiqui
